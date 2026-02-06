@@ -1,0 +1,498 @@
+
+import "./style.css";   
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Tanush |  Developer</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="bg-animation">
+        <div class="circle c1"></div>
+        <div class="circle c2"></div>
+        <div class="circle c3"></div>
+        <div class="particle p1"></div>
+        <div class="particle p2"></div>
+        <div class="particle p3"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-icon">⚡</span>
+                <span class="logo-text">TANUSH</span>
+            </div>
+            <div class="nav-menu">
+                <a href="#home" class="nav-item active">
+                    <span class="nav-icon">🏠</span>
+                    <span class="nav-text">Home</span>
+                </a>
+                <a href="#about" class="nav-item">
+                    <span class="nav-icon">👨‍💻</span>
+                    <span class="nav-text">About</span>
+                </a>
+                <a href="#skills" class="nav-item">
+                    <span class="nav-icon">🛠️</span>
+                    <span class="nav-text">Skills</span>
+                </a>
+                <a href="#projects" class="nav-item">
+                    <span class="nav-icon">🚀</span>
+                    <span class="nav-text">Projects</span>
+                </a>
+                <a href="#contact" class="nav-item">
+                    <span class="nav-icon">📧</span>
+                    <span class="nav-text">Contact</span>
+                </a>
+            </div>
+            <button class="theme-switch">
+                <i class="fas fa-sun"></i>
+            </button>
+            <div class="mobile-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <div class="hero-badge">
+                        <span class="badge-icon">✨</span>
+                        <span class="badge-text">CODE ARTIST</span>
+                    </div>
+                    <h1 class="hero-title">
+                        <span class="title-line">Crafting Digital</span>
+                        <span class="title-line highlight">Experiences</span>
+                    </h1>
+                    <p class="hero-desc">
+                        I transform ideas into elegant code solutions. 
+                        Passionate about creating seamless backend experiences.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#projects" class="action-btn primary">
+                            <span>Explore Work</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                        <a href="#contact" class="action-btn outline">
+                            <span>Let's Connect</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </a>
+                    </div>
+                    <div class="hero-scroll">
+                        <div class="scroll-icon">
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <span>Scroll Down</span>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="visual-card">
+                        <div class="card-content">
+                            <div class="code-display">
+                                <div class="code-line">
+                                    <span class="code-keyword">class</span>
+                                    <span class="code-class">Developer</span>
+                                    <span class="code-bracket">{</span>
+                                </div>
+                                <div class="code-line indent-1">
+                                    <span class="code-keyword">constructor</span>
+                                    <span class="code-bracket">()</span>
+                                    <span class="code-bracket">{</span>
+                                </div>
+                                <div class="code-line indent-2">
+                                    <span class="code-this">this</span>
+                                    <span class="code-dot">.</span>
+                                    <span class="code-prop">name</span>
+                                    <span class="code-operator">=</span>
+                                    <span class="code-string">"Tanushkkumar"</span>
+                                </div>
+                                <div class="code-line indent-2">
+                                    <span class="code-this">this</span>
+                                    <span class="code-dot">.</span>
+                                    <span class="code-prop">role</span>
+                                    <span class="code-operator">=</span>
+                                    <span class="code-string">"Backend Developer"</span>
+                                </div>
+                                <div class="code-line indent-1">
+                                    <span class="code-bracket">}</span>
+                                </div>
+                                <div class="code-line">
+                                    <span class="code-bracket">}</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label">
+                    <span class="label-icon">👨‍💻</span>
+                    <span class="label-text">ABOUT ME</span>
+                </div>
+                <h2 class="section-title">The Story<br><span class="highlight">Behind The Code</span></h2>
+                <p class="section-desc">
+                    Transforming complex problems into elegant solutions
+                </p>
+            </div>
+            <div class="about-content">
+                <div class="about-image">
+                    <div class="image-frame">
+                        <div class="frame-content">
+                            <div class="tech-icons">
+                                <div class="tech-icon" style="--i:0">
+                                    <i class="fab fa-java"></i>
+                                </div>
+                                <div class="tech-icon" style="--i:1">
+                                    <i class="fas fa-leaf"></i>
+                                </div>
+                                <div class="tech-icon" style="--i:2">
+                                    <i class="fas fa-server"></i>
+                                </div>
+                                <div class="tech-icon" style="--i:3">
+                                    <i class="fas fa-code"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <div class="about-block">
+                        <h3>Hello, I'm Tanush</h3>
+                        <p>
+                            A passionate backend developer who loves to build robust systems. 
+                            I specialize in Java and Spring Boot, creating scalable solutions 
+                            that power modern applications.
+                        </p>
+                        <p>
+                            My journey in development is driven by curiosity and the desire 
+                            to create efficient, maintainable code that solves real-world problems.
+                        </p>
+                    </div>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <div class="stat-number">
+                                <span data-count="3">0</span>
+                                <span class="plus">+</span>
+                            </div>
+                            <div class="stat-label">Projects</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">
+                                <span data-count="2">0</span>
+                                <span class="plus">+</span>
+                            </div>
+                            <div class="stat-label">Years</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">
+                                <span data-count="100">0</span>
+                                <span class="plus">+</span>
+                            </div>
+                            <div class="stat-label">Cups of Coffee</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label">
+                    <span class="label-icon">🛠️</span>
+                    <span class="label-text">TECH STACK</span>
+                </div>
+                <h2 class="section-title">Tools &<br><span class="highlight">Technologies</span></h2>
+                <p class="section-desc">
+                    Technologies I work with to build amazing things
+                </p>
+            </div>
+            <div class="skills-grid">
+                <!-- Skill Card 1 -->
+                <div class="skill-card">
+                    <div class="skill-header">
+                        <div class="skill-icon">
+                            <i class="fab fa-java"></i>
+                        </div>
+                        <h3>Java Development</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="tag">Core Java</span>
+                        <span class="tag">OOP Concepts</span>
+                        <span class="tag">Data Structures</span>
+                    </div>
+                    <p class="skill-desc">
+                        Building robust applications with clean, efficient Java code
+                    </p>
+                </div>
+
+                <!-- Skill Card 2 -->
+                <div class="skill-card">
+                    <div class="skill-header">
+                        <div class="skill-icon">
+                            <i class="fas fa-leaf"></i>
+                        </div>
+                        <h3>Spring Framework</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="tag">Spring Boot</span>
+                        <span class="tag">Spring MVC</span>
+                        <span class="tag">Spring Security</span>
+                    </div>
+                    <p class="skill-desc">
+                        Creating scalable backend systems with Spring ecosystem
+                    </p>
+                </div>
+
+                <!-- Skill Card 3 -->
+                <div class="skill-card">
+                    <div class="skill-header">
+                        <div class="skill-icon">
+                            <i class="fas fa-server"></i>
+                        </div>
+                        <h3>Backend Systems</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="tag">REST APIs</span>
+                        <span class="tag">Database Design</span>
+                        <span class="tag">System Architecture</span>
+                    </div>
+                    <p class="skill-desc">
+                        Designing and implementing complete backend solutions
+                    </p>
+                </div>
+
+                <!-- Skill Card 4 -->
+                <div class="skill-card">
+                    <div class="skill-header">
+                        <div class="skill-icon">
+                            <i class="fas fa-tools"></i>
+                        </div>
+                        <h3>Development Tools</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="tag">Git</span>
+                        <span class="tag">Maven</span>
+                        <span class="tag">Postman</span>
+                        <span class="tag">Docker</span>
+                    </div>
+                    <p class="skill-desc">
+                        Using modern tools for efficient development workflow
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label">
+                    <span class="label-icon">🚀</span>
+                    <span class="label-text">MY WORK</span>
+                </div>
+                <h2 class="section-title">Featured<br><span class="highlight">Projects</span></h2>
+                <p class="section-desc">
+                    Some of my recent work and experiments
+                </p>
+            </div>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <div class="project-number">01</div>
+                    <div class="project-content">
+                        <h3 class="project-title">Library System</h3>
+                        <p class="project-desc">
+                            Automated library management with book tracking and user management
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Java</span>
+                            <span class="tech-tag">Spring Boot</span>
+                            <span class="tech-tag">MySQL</span>
+                        </div>
+                    </div>
+                    <div class="project-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-book"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card">
+                    <div class="project-number">02</div>
+                    <div class="project-content">
+                        <h3 class="project-title">E-Commerce Backend</h3>
+                        <p class="project-desc">
+                            Complete online shopping system with product management
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Spring Boot</span>
+                            <span class="tech-tag">REST API</span>
+                            <span class="tech-tag">Security</span>
+                        </div>
+                    </div>
+                    <div class="project-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-shopping-cart"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card">
+                    <div class="project-number">03</div>
+                    <div class="project-content">
+                        <h3 class="project-title">Fitness System</h3>
+                        <p class="project-desc">
+                            Gym management platform for tracking and scheduling
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Java</span>
+                            <span class="tech-tag">API Development</span>
+                            <span class="tech-tag">System Design</span>
+                        </div>
+                        <div class="project-status">
+                            <span class="status-badge">In Progress</span>
+                        </div>
+                    </div>
+                    <div class="project-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-dumbbell"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label">
+                    <span class="label-icon">📧</span>
+                    <span class="label-text">GET IN TOUCH</span>
+                </div>
+                <h2 class="section-title">Let's Create<br><span class="highlight">Together</span></h2>
+                <p class="section-desc">
+                    Ready to discuss ideas or opportunities
+                </p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="info-content">
+                            <h4>Email</h4>
+                            <p>mtanushkkumar@gmail.com</p>
+                            <a href="mailto:mtanushkkumar@gmail.com" class="info-link">
+                                Send Message <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="info-content">
+                            <h4>Phone</h4>
+                            <p>+91 8248502283</p>
+                            <a href="tel:+918248502283" class="info-link">
+                                Call Now <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fab fa-linkedin"></i>
+                        </div>
+                        <div class="info-content">
+                            <h4>LinkedIn</h4>
+                            <p>Connect professionally</p>
+                            <a href="https://www.linkedin.com/in/tanushkkumar-m-404431321/" target="_blank" class="info-link">
+                                Visit Profile <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="messageForm">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="subject" placeholder="Subject" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" placeholder="Your Message" rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">
+                            <span>Send Message</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span class="logo-icon">⚡</span>
+                    <span class="logo-text">TANUSH</span>
+                </div>
+                <p class="footer-tagline">Crafting code with passion</p>
+                <div class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#skills">Skills</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/in/tanushkkumar-m-404431321/" target="_blank" class="social-link">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="mailto:mtanushkkumar@gmail.com" class="social-link">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                    <a href="tel:+918248502283" class="social-link">
+                        <i class="fas fa-phone"></i>
+                    </a>
+                </div>
+                <p class="copyright">© 2026 Tanushkkumar. All magic preserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
